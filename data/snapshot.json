@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-11-08T22:43:17.543Z",
+ "saved_at": "2026-11-23T00:06:18.745Z",
  "trip": {
   "id": "94419d88-c426-4b67-b963-b0029b223886",
   "slug": "hokkaido-2026",
@@ -2140,6 +2140,53 @@
    "created_at": "2026-11-08T12:19:40.469228+00:00",
    "updated_at": "2026-11-08T12:19:40.469228+00:00",
    "deleted_at": null
+  },
+  {
+   "id": "415368d5-5385-4fd3-b131-94831618d583",
+   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
+   "legacy_id": "chiikawa_otaru",
+   "name": "吉伊卡哇 もぐもぐ本舗 小樽店",
+   "category": "shop",
+   "area": "小樽",
+   "venue": "室內",
+   "address": "北海道小樽市堺町6-1",
+   "ja_name": "ちいかわもぐもぐ本舗 小樽店",
+   "ja_address": "北海道小樽市堺町6-1",
+   "phone": "0134-65-7172",
+   "lat": null,
+   "lng": null,
+   "stay_minutes": null,
+   "transport": [
+    "步行"
+   ],
+   "tags": [
+    "吉伊卡哇",
+    "小樽限定",
+    "堺町通",
+    "伴手禮"
+   ],
+   "info": {
+    "buy": "小樽限定變成長尾山雀了！玩偶 3 種，各 ¥2,420",
+    "hours": "9:30～17:30",
+    "closed": "無休（可能依季節調整）；年末年始營業待確認"
+   },
+   "extra": [
+    {
+     "k": "預約規則",
+     "v": "需透過官方 LINE 預約系統申請，入場前一晚 20:00 開放「先着順（先搶先贏）」模式，每人皆需各自持有一張數位票券"
+    },
+    {
+     "k": "交通說明",
+     "v": "在堺町通上，南小樽站走路約 8 分鐘，可以和 LeTAO、小樽運河一起逛"
+    }
+   ],
+   "note": "2026 年 7 月開的北海道第一家吉伊卡哇もぐもぐ本舗，有約 90 種小樽限定商品。熱門商品可能缺貨。",
+   "is_wishlist": true,
+   "created_by": "整理",
+   "updated_by": "整理",
+   "created_at": "2026-11-18T11:43:04.10408+00:00",
+   "updated_at": "2026-11-18T11:43:04.10408+00:00",
+   "deleted_at": null
   }
  ],
  "itinerary_items": [
@@ -2921,29 +2968,6 @@
    "deleted_at": null
   },
   {
-   "id": "c3ac9bc4-1940-46eb-9b9d-763ccde2c650",
-   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
-   "day": "2026-12-29",
-   "slot": "allday",
-   "position": 1,
-   "place_id": null,
-   "place_snapshot": {},
-   "title": "🚌 旭川一日遊套裝行程",
-   "kind": "fixed",
-   "start_time": null,
-   "end_time": null,
-   "locked": true,
-   "pinned": false,
-   "status": "must",
-   "group_label": null,
-   "note": "07:50 大通站 31 號出口集合（07:40 前到）；旭山動物園 → Ken & Mary 之樹 → 白鬚瀑布 → 白金青池 → 森林精靈露臺；約 17:50 回大通；TWD 1,710／每位",
-   "created_by": "匯入",
-   "updated_by": "整理",
-   "created_at": "2026-10-16T08:49:48.669525+00:00",
-   "updated_at": "2026-10-27T09:09:45.718445+00:00",
-   "deleted_at": null
-  },
-  {
    "id": "12e9ef8d-1b24-432b-93da-c48351c196f1",
    "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
    "day": "2026-12-29",
@@ -2966,6 +2990,29 @@
    "created_by": "整理",
    "updated_by": "整理",
    "created_at": "2026-10-27T09:09:45.718445+00:00",
+   "updated_at": "2026-10-27T09:09:45.718445+00:00",
+   "deleted_at": null
+  },
+  {
+   "id": "c3ac9bc4-1940-46eb-9b9d-763ccde2c650",
+   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
+   "day": "2026-12-29",
+   "slot": "allday",
+   "position": 1,
+   "place_id": null,
+   "place_snapshot": {},
+   "title": "🚌 旭川一日遊套裝行程",
+   "kind": "fixed",
+   "start_time": null,
+   "end_time": null,
+   "locked": true,
+   "pinned": false,
+   "status": "must",
+   "group_label": null,
+   "note": "07:50 大通站 31 號出口集合（07:40 前到）；旭山動物園 → Ken & Mary 之樹 → 白鬚瀑布 → 白金青池 → 森林精靈露臺；約 17:50 回大通；TWD 1,710／每位",
+   "created_by": "匯入",
+   "updated_by": "整理",
+   "created_at": "2026-10-16T08:49:48.669525+00:00",
    "updated_at": "2026-10-27T09:09:45.718445+00:00",
    "deleted_at": null
   },
@@ -3024,33 +3071,6 @@
    "deleted_at": null
   },
   {
-   "id": "03288d0a-6bce-40c3-96c4-195ec31504d1",
-   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
-   "day": "2026-12-30",
-   "slot": "evening",
-   "position": 1,
-   "place_id": "a4844bab-772d-4b2c-ada4-038f288a38b7",
-   "place_snapshot": {
-    "area": "小樽",
-    "name": "cafe BAAL",
-    "address": "北海道小樽市稲穂3-8-10"
-   },
-   "title": "cafe BAAL",
-   "kind": "visit",
-   "start_time": null,
-   "end_time": null,
-   "locked": false,
-   "pinned": false,
-   "status": "must",
-   "group_label": null,
-   "note": null,
-   "created_by": "Doludo",
-   "updated_by": "Doludo",
-   "created_at": "2026-11-08T12:19:56.769261+00:00",
-   "updated_at": "2026-11-08T12:20:11.66729+00:00",
-   "deleted_at": null
-  },
-  {
    "id": "54204ac0-70e1-4f0f-85b2-d373a5896057",
    "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
    "day": "2026-12-30",
@@ -3075,6 +3095,33 @@
    "updated_by": "Doludo",
    "created_at": "2026-11-08T08:41:01.889597+00:00",
    "updated_at": "2026-11-08T11:08:51.844499+00:00",
+   "deleted_at": null
+  },
+  {
+   "id": "03288d0a-6bce-40c3-96c4-195ec31504d1",
+   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
+   "day": "2026-12-30",
+   "slot": "evening",
+   "position": 1,
+   "place_id": "a4844bab-772d-4b2c-ada4-038f288a38b7",
+   "place_snapshot": {
+    "area": "小樽",
+    "name": "cafe BAAL",
+    "address": "北海道小樽市稲穂3-8-10"
+   },
+   "title": "cafe BAAL",
+   "kind": "visit",
+   "start_time": null,
+   "end_time": null,
+   "locked": false,
+   "pinned": false,
+   "status": "must",
+   "group_label": null,
+   "note": null,
+   "created_by": "Doludo",
+   "updated_by": "Doludo",
+   "created_at": "2026-11-08T12:19:56.769261+00:00",
+   "updated_at": "2026-11-08T12:20:11.66729+00:00",
    "deleted_at": null
   },
   {
@@ -3105,33 +3152,6 @@
    "deleted_at": null
   },
   {
-   "id": "c2d4e4d9-34b2-41ed-80c4-bf21650bf933",
-   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
-   "day": "2026-12-30",
-   "slot": "morning",
-   "position": 2,
-   "place_id": "e1c22f14-bd34-401d-b6cb-2c37b48d9414",
-   "place_snapshot": {
-    "area": "小樽",
-    "name": "輸送帶壽司 Toppi～ 小樽運河通店",
-    "address": "北海道小樽市港町6-4"
-   },
-   "title": "輸送帶壽司 Toppi～ 小樽運河通店",
-   "kind": "visit",
-   "start_time": null,
-   "end_time": null,
-   "locked": false,
-   "pinned": false,
-   "status": "must",
-   "group_label": null,
-   "note": null,
-   "created_by": "Doludo",
-   "updated_by": "Doludo",
-   "created_at": "2026-11-08T11:02:49.289766+00:00",
-   "updated_at": "2026-11-08T11:09:06.822853+00:00",
-   "deleted_at": null
-  },
-  {
    "id": "98d02906-0efd-4464-8ce6-44f4b4562b7e",
    "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
    "day": "2026-12-30",
@@ -3159,11 +3179,65 @@
    "deleted_at": null
   },
   {
-   "id": "072153e0-ffc6-4b7c-9c26-79b66c76d14c",
+   "id": "c2d4e4d9-34b2-41ed-80c4-bf21650bf933",
+   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
+   "day": "2026-12-30",
+   "slot": "morning",
+   "position": 2,
+   "place_id": "e1c22f14-bd34-401d-b6cb-2c37b48d9414",
+   "place_snapshot": {
+    "area": "小樽",
+    "name": "輸送帶壽司 Toppi～ 小樽運河通店",
+    "address": "北海道小樽市港町6-4"
+   },
+   "title": "輸送帶壽司 Toppi～ 小樽運河通店",
+   "kind": "visit",
+   "start_time": null,
+   "end_time": null,
+   "locked": false,
+   "pinned": false,
+   "status": "must",
+   "group_label": null,
+   "note": null,
+   "created_by": "Doludo",
+   "updated_by": "Doludo",
+   "created_at": "2026-11-08T11:02:49.289766+00:00",
+   "updated_at": "2026-11-08T11:09:06.822853+00:00",
+   "deleted_at": null
+  },
+  {
+   "id": "a978a7bc-4610-407a-9120-c9b49d5214cb",
    "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
    "day": "2026-12-30",
    "slot": "afternoon",
    "position": 3,
+   "place_id": "415368d5-5385-4fd3-b131-94831618d583",
+   "place_snapshot": {
+    "area": "小樽",
+    "name": "吉伊卡哇 もぐもぐ本舗 小樽店",
+    "address": "北海道小樽市堺町6-1"
+   },
+   "title": "吉伊卡哇 もぐもぐ本舗 小樽店 (前一天要預約)",
+   "kind": "visit",
+   "start_time": null,
+   "end_time": null,
+   "locked": false,
+   "pinned": false,
+   "status": "must",
+   "group_label": null,
+   "note": null,
+   "created_by": "Miya",
+   "updated_by": "Miya",
+   "created_at": "2026-11-18T11:43:27.433662+00:00",
+   "updated_at": "2026-11-18T11:44:06.203299+00:00",
+   "deleted_at": null
+  },
+  {
+   "id": "072153e0-ffc6-4b7c-9c26-79b66c76d14c",
+   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
+   "day": "2026-12-30",
+   "slot": "afternoon",
+   "position": 4,
    "place_id": "c4a9cb3c-1570-4552-9e4b-02235c5cb903",
    "place_snapshot": {
     "area": "小樽",
@@ -3180,9 +3254,9 @@
    "group_label": null,
    "note": null,
    "created_by": "Doludo",
-   "updated_by": "Doludo",
+   "updated_by": "Miya",
    "created_at": "2026-11-08T11:08:33.311705+00:00",
-   "updated_at": "2026-11-08T11:12:27.818335+00:00",
+   "updated_at": "2026-11-18T11:43:36.097115+00:00",
    "deleted_at": null
   },
   {
@@ -3210,6 +3284,33 @@
    "updated_by": "Doludo",
    "created_at": "2026-11-08T11:23:26.977925+00:00",
    "updated_at": "2026-11-08T11:23:33.51078+00:00",
+   "deleted_at": null
+  },
+  {
+   "id": "35db114d-4bdc-47a9-904c-6f952eef6792",
+   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
+   "day": "2026-12-31",
+   "slot": "morning",
+   "position": 1,
+   "place_id": "f1929c6f-3d11-45a2-8a33-9cf48cf1b04b",
+   "place_snapshot": {
+    "area": "札幌（市區其他）",
+    "name": "藻岩山",
+    "address": "北海道札幌市中央区伏見5丁目3-7（山麓站）"
+   },
+   "title": "藻岩山",
+   "kind": "visit",
+   "start_time": null,
+   "end_time": null,
+   "locked": false,
+   "pinned": false,
+   "status": "must",
+   "group_label": null,
+   "note": null,
+   "created_by": "Doludo",
+   "updated_by": "Doludo",
+   "created_at": "2026-11-08T11:21:50.886773+00:00",
+   "updated_at": "2026-11-08T11:21:57.75068+00:00",
    "deleted_at": null
   },
   {
@@ -3269,18 +3370,18 @@
    "deleted_at": null
   },
   {
-   "id": "35db114d-4bdc-47a9-904c-6f952eef6792",
+   "id": "55df7986-6afd-4ebd-a98e-9c75707af2be",
    "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
    "day": "2026-12-31",
-   "slot": "morning",
-   "position": 1,
-   "place_id": "f1929c6f-3d11-45a2-8a33-9cf48cf1b04b",
+   "slot": "afternoon",
+   "position": 2,
+   "place_id": "5544347d-765e-4781-855f-549d1b01e83b",
    "place_snapshot": {
-    "area": "札幌（市區其他）",
-    "name": "藻岩山",
-    "address": "北海道札幌市中央区伏見5丁目3-7（山麓站）"
+    "area": "札幌（札幌站周邊）",
+    "name": "JR 塔展望室 T38",
+    "address": "北海道札幌市中央区北5条西2丁目5 JR塔 38F"
    },
-   "title": "藻岩山",
+   "title": "JR 塔展望室 T38",
    "kind": "visit",
    "start_time": null,
    "end_time": null,
@@ -3291,8 +3392,8 @@
    "note": null,
    "created_by": "Doludo",
    "updated_by": "Doludo",
-   "created_at": "2026-11-08T11:21:50.886773+00:00",
-   "updated_at": "2026-11-08T11:21:57.75068+00:00",
+   "created_at": "2026-11-08T11:21:42.487921+00:00",
+   "updated_at": "2026-11-08T11:23:33.51078+00:00",
    "deleted_at": null
   },
   {
@@ -3320,33 +3421,6 @@
    "updated_by": "Doludo",
    "created_at": "2026-11-08T11:22:33.118306+00:00",
    "updated_at": "2026-11-08T11:22:39.346467+00:00",
-   "deleted_at": null
-  },
-  {
-   "id": "55df7986-6afd-4ebd-a98e-9c75707af2be",
-   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
-   "day": "2026-12-31",
-   "slot": "afternoon",
-   "position": 2,
-   "place_id": "5544347d-765e-4781-855f-549d1b01e83b",
-   "place_snapshot": {
-    "area": "札幌（札幌站周邊）",
-    "name": "JR 塔展望室 T38",
-    "address": "北海道札幌市中央区北5条西2丁目5 JR塔 38F"
-   },
-   "title": "JR 塔展望室 T38",
-   "kind": "visit",
-   "start_time": null,
-   "end_time": null,
-   "locked": false,
-   "pinned": false,
-   "status": "must",
-   "group_label": null,
-   "note": null,
-   "created_by": "Doludo",
-   "updated_by": "Doludo",
-   "created_at": "2026-11-08T11:21:42.487921+00:00",
-   "updated_at": "2026-11-08T11:23:33.51078+00:00",
    "deleted_at": null
   },
   {
@@ -3477,6 +3551,33 @@
    "deleted_at": null
   },
   {
+   "id": "12d272fb-e03b-4606-b0c9-a917a6c1d956",
+   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
+   "day": "2027-01-02",
+   "slot": "afternoon",
+   "position": 1,
+   "place_id": "1cc581fc-7a34-4964-8b5d-3dc2a981fad8",
+   "place_snapshot": {
+    "area": "札幌（市區其他）",
+    "name": "札幌諏訪神社",
+    "address": "北海道札幌市東区北12条東1丁目1-10"
+   },
+   "title": "札幌諏訪神社",
+   "kind": "visit",
+   "start_time": null,
+   "end_time": null,
+   "locked": false,
+   "pinned": false,
+   "status": "must",
+   "group_label": null,
+   "note": null,
+   "created_by": "Doludo",
+   "updated_by": "Doludo",
+   "created_at": "2026-11-08T09:09:01.574115+00:00",
+   "updated_at": "2026-11-08T11:25:08.971063+00:00",
+   "deleted_at": null
+  },
+  {
    "id": "be76e564-ae98-4898-ba8b-ea144c4107ce",
    "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
    "day": "2027-01-02",
@@ -3529,33 +3630,6 @@
    "updated_by": "Doludo",
    "created_at": "2026-11-08T09:08:46.257104+00:00",
    "updated_at": "2026-11-08T09:08:51.608285+00:00",
-   "deleted_at": null
-  },
-  {
-   "id": "12d272fb-e03b-4606-b0c9-a917a6c1d956",
-   "trip_id": "94419d88-c426-4b67-b963-b0029b223886",
-   "day": "2027-01-02",
-   "slot": "afternoon",
-   "position": 1,
-   "place_id": "1cc581fc-7a34-4964-8b5d-3dc2a981fad8",
-   "place_snapshot": {
-    "area": "札幌（市區其他）",
-    "name": "札幌諏訪神社",
-    "address": "北海道札幌市東区北12条東1丁目1-10"
-   },
-   "title": "札幌諏訪神社",
-   "kind": "visit",
-   "start_time": null,
-   "end_time": null,
-   "locked": false,
-   "pinned": false,
-   "status": "must",
-   "group_label": null,
-   "note": null,
-   "created_by": "Doludo",
-   "updated_by": "Doludo",
-   "created_at": "2026-11-08T09:09:01.574115+00:00",
-   "updated_at": "2026-11-08T11:25:08.971063+00:00",
    "deleted_at": null
   },
   {
