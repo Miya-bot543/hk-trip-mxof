@@ -237,12 +237,12 @@ export const DAYS = [
 ];
 
 export const PLACES = [
-  {id:"cts", name:"新千歲機場", x:960, y:640, lx:960, ly:745, color:"#5fa8d6", info:"12/25 中華航空 4 位抵達；12/26 星宇航空 3 位抵達；12/28 還車；01/02 星宇 3 位返台中；01/03 中華 4 位返桃園。", days:[0,1,3,8,9], hotels:[]},
-  {id:"nob", name:"登別", x:490, y:800, lx:330, ly:905, color:"#e88db4", info:"溫泉住宿 3 晚，住登別 adex inn（12/25 起 4 人，12/26 起加訂 3 人）。", days:[0,1,2,3], hotels:[0]},
-  {id:"spk", name:"札幌", x:420, y:470, lx:215, ly:545, color:"#9a7fd6", info:"住宿 6 晚，依序住 APA、札幌民宿、Vessel Hotel。", days:[3,4,5,6,7,8,9], hotels:[1,2,3], link:"07"},
-  {id:"asa", name:"旭川", x:860, y:360, lx:860, ly:270, color:"#e88db4", info:"12/29 旭川一日遊套裝行程（TWD 1,710／每位），從札幌出發。", days:[4], hotels:[], link:"06"},
-  {id:"otr", name:"小樽", x:220, y:330, lx:120, ly:240, color:"#e88db4", info:"12/30 小樽一日遊，從札幌出發，交通待確認。", days:[5], hotels:[], link:"07"},
-  {id:"ski", name:"手稻滑雪場", x:470, y:258, lx:560, ly:160, color:"#e9b44a", info:"01/01 滑雪，在札幌手稻滑雪場（サッポロテイネ）Olympia 區，位在札幌市區西北方的手稻區。", days:[7], hotels:[], link:"06"}
+  {id:"cts", name:"新千歲機場", x:1090, y:590, lx:1215, ly:760, color:"#5fa8d6", info:"12/25 中華航空 4 位抵達；12/26 星宇航空 3 位抵達；12/28 還車；01/02 星宇 3 位返台中；01/03 中華 4 位返桃園。", days:[0,1,3,8,9], hotels:[]},
+  {id:"nob", name:"登別", x:350, y:850, lx:620, ly:975, color:"#e88db4", info:"溫泉住宿 3 晚，住登別 adex inn（12/25 起 4 人，12/26 起加訂 3 人）。", days:[0,1,2,3], hotels:[0]},
+  {id:"spk", name:"札幌", x:620, y:500, lx:470, ly:640, color:"#9a7fd6", info:"住宿 6 晚，依序住 APA、札幌民宿、Vessel Hotel。", days:[3,4,5,6,7,8,9], hotels:[1,2,3], link:"07"},
+  {id:"asa", name:"旭川", x:1160, y:330, lx:1330, ly:175, color:"#e88db4", info:"12/29 旭川一日遊套裝行程（TWD 1,710／每位），從札幌出發。", days:[4], hotels:[], link:"06"},
+  {id:"otr", name:"小樽", x:250, y:320, lx:120, ly:450, color:"#e88db4", info:"12/30 小樽一日遊，從札幌出發，交通待確認。", days:[5], hotels:[], link:"07"},
+  {id:"ski", name:"手稻滑雪場", x:790, y:160, lx:990, ly:70, color:"#e9b44a", info:"01/01 滑雪，在札幌手稻滑雪場（サッポロテイネ）Olympia 區，位在札幌市區西北方的手稻區。", days:[7], hotels:[], link:"06"}
 ];
 export const TODAY_PLACE = ["nob","nob","nob","spk","asa","otr","spk","ski","spk","cts"];
 /* [起點, 終點, 是否待確認] */

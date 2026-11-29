@@ -5,13 +5,10 @@ import { todayIdx, inTrip } from "./today.js";
 
 export function mapHTML(){
   const P = Object.fromEntries(PLACES.map(p=>[p.id,p]));
-  const seg = ROUTE.map(([a,b,t],k)=>{
+  const seg = ROUTE.map(([a,b,t])=>{
     const A=P[a],B=P[b], dx=B.x-A.x, dy=B.y-A.y, L=Math.hypot(dx,dy)||1;
     const mx=(A.x+B.x)/2+(-dy/L)*70, my=(A.y+B.y)/2+(dx/L)*70;
-    const nx=(A.x+B.x)/2+(-dy/L)*36, ny=(A.y+B.y)/2+(dx/L)*36;
-    return `<path class="rt ${t?'rt-tbd':''}" d="M${A.x} ${A.y} Q${mx} ${my} ${B.x} ${B.y}" marker-end="url(#arr2)"/>
-      <circle cx="${nx}" cy="${ny}" r="25" fill="#fff" stroke="#9a7fd6" stroke-width="4"/>
-      <text x="${nx}" y="${ny+10}" text-anchor="middle" class="rt-n">${k+1}</text>`;
+    return `<path class="rt ${t?'rt-tbd':''}" d="M${A.x} ${A.y} Q${mx} ${my} ${B.x} ${B.y}" marker-end="url(#arr2)"/>`;
   }).join("");
   const ti=todayIdx(), tp = inTrip(ti) ? TODAY_PLACE[ti] : null;
   const pts = PLACES.map(p=>{ const w=p.name.length*40+56;
@@ -34,7 +31,7 @@ export function mapHTML(){
           ${seg}${pts}
         </svg>
       </div>
-      <p class="muted" style="margin:8px 6px 0">🗺️ 插畫示意地圖，非實際比例。數字是移動順序，金色虛線是 01/01 往返手稻滑雪場。點地名看相關日期與住宿。</p>
+      <p class="muted" style="margin:8px 6px 0">🗺️ 插畫示意地圖，非實際比例。紫色線是移動路線，金色虛線是 01/01 往返手稻滑雪場。點地名看相關日期與住宿。</p>
     </div>
     <div class="card pink" id="placeInfo" aria-live="polite">
       <span class="tag">點地圖上的地名</span>
