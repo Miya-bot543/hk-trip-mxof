@@ -167,7 +167,7 @@ export const BUDGET_INFO = {
       "兩種模式：「單機使用」資料只存在自己手機；「雲端共用」可以建立旅程代碼，分享給旅伴一起記帳",
       "結算時會算出每個人應付／應收和建議轉帳方式，還能複製報告貼到 LINE 群組",
       "可以「加入主畫面」，像 App 一樣快速開啟"],
-    url:"https://keen-kulfi-7d676b.netlify.app/", button:"開啟旅行分帳小幫手 ↗"}
+    url:"https://manji-go.netlify.app/", button:"開啟旅行分帳小幫手 ↗"}
 };
 
 /* 札幌大眾交通（2026 年公開資料整理；班次、票價以官方為準） */
