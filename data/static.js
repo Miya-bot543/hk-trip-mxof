@@ -221,7 +221,7 @@ export const DAYS = [
   {md:"12/29", wd:"二", title:"旭川一日遊", area:"旭川（從札幌出發）", transport:"參加套裝一日遊，大通站 31 號出口上下車",
    plan:["07:40 前到大通站 31 號出口集合（07:50 出發，遲到不退款）","10:15 旭山動物園（約 2 小時）","12:50 Ken & Mary 之樹（車上看）","13:10 白鬚瀑布（約 20 分）","13:40 白金青池（約 20 分）","15:00 森林精靈露臺（約 30 分，關閉時改去拓真館）","17:30 約到札幌站北口，17:50 約到大通站 31 號出口（看路況）"], cost:"TWD 1,710／每位", stay:1, checkout:null, link:"06",
    alerts:["白鬚瀑布雪天很滑，請穿防滑雪靴","行程可能依交通、天候、人數調整"]},
-  {md:"12/30", wd:"三", title:"札幌", area:"札幌", transport:null, plan:[], stay:1, checkout:null, pocket:true},
+  {md:"12/30", wd:"三", title:"小樽", area:"小樽", transport:null, plan:[], stay:1, checkout:null, pocket:true},
   {md:"12/31", wd:"四", title:"更換至札幌民宿・跨年夜", area:"札幌", transport:"計程車或市電",
    plan:["10:00 前退房 APA 札幌薄野站前飯店","15:00 後入住札幌民宿"], stay:2, checkout:1, pocket:true},
   {md:"01/01", wd:"五", title:"滑雪・元旦", area:"札幌手稻滑雪場（Olympia）", transport:"MID Travel 專車往返",
@@ -239,13 +239,14 @@ export const DAYS = [
 export const PLACES = [
   {id:"cts", name:"新千歲機場", x:960, y:640, lx:960, ly:745, color:"#5fa8d6", info:"12/25 中華航空 4 位抵達；12/26 星宇航空 3 位抵達；12/28 還車；01/02 星宇 3 位返台中；01/03 中華 4 位返桃園。", days:[0,1,3,8,9], hotels:[]},
   {id:"nob", name:"登別", x:490, y:800, lx:330, ly:905, color:"#e88db4", info:"溫泉住宿 3 晚，住登別 adex inn（12/25 起 4 人，12/26 起加訂 3 人）。", days:[0,1,2,3], hotels:[0]},
-  {id:"spk", name:"札幌", x:420, y:470, lx:250, ly:400, color:"#9a7fd6", info:"住宿 6 晚，依序住 APA、札幌民宿、Vessel Hotel。", days:[3,4,5,6,7,8,9], hotels:[1,2,3], link:"07"},
+  {id:"spk", name:"札幌", x:420, y:470, lx:215, ly:545, color:"#9a7fd6", info:"住宿 6 晚，依序住 APA、札幌民宿、Vessel Hotel。", days:[3,4,5,6,7,8,9], hotels:[1,2,3], link:"07"},
   {id:"asa", name:"旭川", x:860, y:360, lx:860, ly:270, color:"#e88db4", info:"12/29 旭川一日遊套裝行程（TWD 1,710／每位），從札幌出發。", days:[4], hotels:[], link:"06"},
+  {id:"otr", name:"小樽", x:220, y:330, lx:120, ly:240, color:"#e88db4", info:"12/30 小樽一日遊，從札幌出發，交通待確認。", days:[5], hotels:[], link:"07"},
   {id:"ski", name:"手稻滑雪場", x:470, y:258, lx:560, ly:160, color:"#e9b44a", info:"01/01 滑雪，在札幌手稻滑雪場（サッポロテイネ）Olympia 區，位在札幌市區西北方的手稻區。", days:[7], hotels:[], link:"06"}
 ];
-export const TODAY_PLACE = ["nob","nob","nob","spk","asa","spk","spk","ski","spk","cts"];
+export const TODAY_PLACE = ["nob","nob","nob","spk","asa","otr","spk","ski","spk","cts"];
 /* [起點, 終點, 是否待確認] */
-export const ROUTE = [["cts","nob",0],["nob","cts",0],["cts","spk",0],["spk","asa",0],["asa","spk",0],["spk","ski",1],["ski","spk",1],["spk","cts",0]];
+export const ROUTE = [["cts","nob",0],["nob","cts",0],["cts","spk",0],["spk","asa",0],["asa","spk",0],["spk","otr",0],["otr","spk",0],["spk","ski",1],["ski","spk",1],["spk","cts",0]];
 
 export const CHAPTERS = [
   ["01","❄️","北海道 10 日遊總覽與行程地圖","總覽地圖"],["02","✈️","航班資訊與行李規定","航班"],

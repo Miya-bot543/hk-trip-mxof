@@ -51,7 +51,7 @@ export default function ch05(){
     : `<p><span class="tbd">當日景點待確認</span></p>`;
   const extra = (d.cost?`<p>💰 費用：${esc(d.cost)}</p>`:'') +
     (d.link?`<button class="btn" data-go="${d.link}">查看章節 ${d.link}</button> `:'') +
-    (d.pocket?`<button class="btn ghost" data-go="07">🍜 看札幌口袋名單</button>`:'');
+    (d.pocket?`<button class="btn ghost" data-go="07">🍜 看${d.area==='小樽'?'小樽':'札幌'}口袋名單</button>`:'');
   const from = S.carAt ?? i; S.carAt = i;
   return `${head("05")}${ropeway(i, from)}
   <div class="card lilac" style="margin:14px 0">

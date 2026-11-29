@@ -27,7 +27,7 @@ export function mapHTML(){
   return `<div class="mapbox">
     <div class="card map lilac" style="padding:10px">
       <div class="imap">
-        <img src="${MAP_IMG}" alt="北海道冬季立體插畫地圖：札幌、手稻滑雪場、旭川、新千歲機場、登別" width="1448" height="1086" loading="lazy">
+        <img src="${MAP_IMG}" alt="北海道冬季立體插畫地圖：札幌、小樽、手稻滑雪場、旭川、新千歲機場、登別" width="1448" height="1086" loading="lazy">
         <svg viewBox="0 0 1448 1086" role="img" aria-label="可點選的行程地點與路線">
           <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
             <path d="M0 0 L10 5 L0 10z" fill="#9a7fd6"/></marker></defs>
@@ -38,7 +38,7 @@ export function mapHTML(){
     </div>
     <div class="card pink" id="placeInfo" aria-live="polite">
       <span class="tag">點地圖上的地名</span>
-      <p>點選新千歲機場、登別、札幌、旭川或手稻滑雪場，這裡會顯示相關日期、住宿與行程。</p>
+      <p>點選新千歲機場、登別、札幌、小樽、旭川或手稻滑雪場，這裡會顯示相關日期、住宿與行程。</p>
       <p class="muted">本網站不提供即時導航或車程。</p>
     </div></div>`;
 }
